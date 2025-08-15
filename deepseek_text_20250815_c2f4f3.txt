@@ -1,0 +1,17 @@
+/src/
+  ├── api/
+  │   ├── api.js          # API service layer
+  │   └── websocket.js    # Real-time updates
+  ├── auth/
+  │   └── auth.js         # Authentication handling
+  ├── components/
+  │   ├── charts/         # Data visualization
+  │   ├── dashboard/      # Dashboard components
+  │   ├── widgets/        # AI widgets
+  │   └── ui/             # UI elements
+  ├── stores/
+  │   └── store.js        # State management
+  ├── utils/
+  │   ├── helpers.js      # Utility functions
+  │   └── validation.js   # Form validation
+  └── app.js              # Main application entry
